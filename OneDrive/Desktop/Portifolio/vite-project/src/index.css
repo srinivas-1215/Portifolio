@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+
+
+/* Tailwind required additions */
+
+@theme{
+  --font-bitcount:"Bitcount Grid Double";
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+
+@layer components{
+  @keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 1s ease-in-out;
+}
+
+/* Card3D.css */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.card-3d {
+  transition: transform 0.5s ease-in-out;
+}
+
+.perspective-1000:hover .card-3d {
+  transform: rotateY(15deg) rotateX(10deg);
+}
+
+/* Custom translateZ for 3D effect */
+.translate-z-50 {
+  transform: translateZ(50px);
+}
+
+
+
+
+.bg-img{
+  background-image: url("./components//3d card/Srinu.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: inherit;
+}
+
+
+
+
+}
